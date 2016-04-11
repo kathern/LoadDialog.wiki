@@ -1,0 +1,1 @@
+Welcome to the LoadDialog wiki!![](LoadDialog/load.gif)
